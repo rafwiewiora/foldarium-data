@@ -1,0 +1,10 @@
+{
+  "schema_version": "foldarium.data-release/v1",
+  "release": "legacy-public-v1",
+  "source_repository": "https://github.com/rafwiewiora/foldarium",
+  "source_commit": "f26254f145498066802d0f2ae5f99ae6308ff0f1",
+  "archive": "foldarium-legacy-public-v1.tar.gz",
+  "archive_sha256": "b58bc1c0fd297c1a46fe85b7c28eedc19f1b93a8ec51ab189763d10e681f5484",
+  "payload_file_count": 1504,
+  "archive_root": "foldarium-legacy-public-v1"
+}
